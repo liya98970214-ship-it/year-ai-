@@ -8,6 +8,54 @@
       "source": "vercel-labs/agent-browser",
       "sourceType": "github"
     },
+    "analyst-research": {
+      "commit": "8aae5e4936688559ac88bfd9406b7d3f952c6d70",
+      "computedHash": "e9b49a0ca77ac81d9862258face025929c322147e097f49e7ea2dc5904d3312f",
+      "installMode": "copy",
+      "skillPath": "skills/analyst-research/SKILL.md",
+      "source": "genli-ai/market-research-skills",
+      "sourceType": "github"
+    },
+    "battle-card-builder": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "f1639cc993d41005f8025338aa5bd7e064cf9af24c2bf948d1bb374f118acd64",
+      "installMode": "copy",
+      "skillPath": "skills/battle-card-builder/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "competitive-analysis-process": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "709a0fa5fd94328fba12df0d60bdf0bb071f4313cba9e683f41664f132f7ab6a",
+      "installMode": "copy",
+      "skillPath": "skills/competitive-analysis-process/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "competitive-matrix": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "2310e8c035080ee890afa24f8b4cb4cf2cbb91466c49c996e7d465b6b94cec87",
+      "installMode": "copy",
+      "skillPath": "skills/competitive-matrix/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "competitive-research-snapshot": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "364bdcccb29a12fe841b2fff39fb352f9f698c03bfef764283e24afd7bad0ed8",
+      "installMode": "copy",
+      "skillPath": "skills/competitive-research-snapshot/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "design-pet-nutrition-plan": {
+      "commit": "be4b6e5fa1e10bed4f8b2e2fcbe7ebd33eda95b4",
+      "computedHash": "1fba489e006e142923513f20ed74804eb344474966dbb4708fe23e3510ad453f",
+      "installMode": "copy",
+      "skillPath": "skills/pets/nutrition/skills/design-pet-nutrition-plan/SKILL.md",
+      "source": "jeffreytse/grimoire-core",
+      "sourceType": "github"
+    },
     "domain-modeling": {
       "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
       "computedHash": "e528181cc3ef908ba6267c47ec9877d4ac904fa5e74e7fdd106d4b067a687116",
@@ -46,6 +94,110 @@
       "installMode": "copy",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "market-landscape-scan": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "3ea82e3f808351d80df05c70c6e70906a34b0b2d360e90b9c934c5e390799889",
+      "installMode": "copy",
+      "skillPath": "skills/market-landscape-scan/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "message-house": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "f292746f328dfe2566355581496cb72a99c6b6d72349d31be9338a856e0a4732",
+      "installMode": "copy",
+      "skillPath": "skills/message-house/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "positioning-statement": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "8f04f4105b40d5b96c54241dba363442635b18538cc097b5a9a2667945c65293",
+      "installMode": "copy",
+      "skillPath": "skills/positioning-statement/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "prd-development": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "a2a24a5d2bf0e7466cda26ca13347d9088f20ebffdcc1d87ff6ca5952b7fd400",
+      "installMode": "copy",
+      "skillPath": "skills/prd-development/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "press-release": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "f8502068741f4343b3b3a448598bc56a512eaf5088579ab8113b897cd2e21035",
+      "installMode": "copy",
+      "skillPath": "skills/press-release/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "roadmap-planning": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "a39e1cf17d5592807eaead000228194894dad917a1c067ad82fa5700649a58e9",
+      "installMode": "copy",
+      "skillPath": "skills/roadmap-planning/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "sales-value-narrative": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "150fb8fec9c305ea253271e78a0b93a52a460851bb41da7b8b56a08516a8da5a",
+      "installMode": "copy",
+      "skillPath": "skills/sales-value-narrative/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "setup-matt-pocock-skills": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "9374516d587925001361f819bf849fbd023255deaf8b0b33d1e26fc2f1b50d05",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "sprint-planning": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "45a8864931ea5b66d55e727e40068c26274f991badf99eb6d12c104ece02f59b",
+      "installMode": "copy",
+      "skillPath": "skills/sprint-planning/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "tam-sam-som-calculator": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "2abed1d7a50228745bb3e51409b70c948232cd6406409973734665f01ace0497",
+      "installMode": "copy",
+      "skillPath": "skills/tam-sam-som-calculator/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "to-spec": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "eb934b5eda9523c7853a2741544bd4721ee1bea471f5a04f8397827f67bdbdda",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "to-tickets": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "47fd8213fdeb06518742443d9acee53deeded22572a88d8528dfca523234503b",
+      "installMode": "copy",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "verifying": {
+      "commit": "8aae5e4936688559ac88bfd9406b7d3f952c6d70",
+      "computedHash": "9b6e88ca1a85ed794644ccc95ef2ea37f810da7cf20f95c4400f472c69738d51",
+      "installMode": "copy",
+      "skillPath": "skills/verifying/SKILL.md",
+      "source": "genli-ai/market-research-skills",
       "sourceType": "github"
     }
   },

@@ -98,3 +98,114 @@ agent-browser skills list      # 查看可用专项技能
 本仓库环境已验证：CLI `agent-browser 0.45.1` 可安装运行、
 `agent-browser skills get core` 正常输出；但沙箱网络无法下载 Chrome
 （`agent-browser install` 在该环境下失败），在自己电脑上执行上述命令即可。
+
+## 已安装技能：产品经理业务类（市场/竞品/开发/项目管理/宠物营养/卖点与介绍）
+
+检索说明：`npx skills find` 的搜索接口在沙箱网络不可达，故改用 GitHub 搜索 +
+本地克隆逐个审阅 `SKILL.md` 内容后筛选（看来源信誉、星数、许可证、是否依赖
+专有工具、数字是否标注来源）。最终新增 19 个技能（本仓库共 25 个），分四组：
+
+### 1. Dean Peters 产品经理技能包（13 个）
+
+来源 [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills)
+（8,510 ★）。许可证为 CC BY-NC-SA 4.0，但作者 `LICENSING.md` 明确允许：
+在营利公司日常工作中使用、装进自己的 AI Agent、分享给同事、改编自用；
+用技能产出的 PRD/分析/路线图归你（或雇主）所有；不可把技能本身打包售卖。
+
+| 方向 | 技能 | 用途 |
+| --- | --- | --- |
+| 市场分析 | `market-landscape-scan` | 市场细分、玩家图谱（直接/相邻/替代品）、空白机会，带证据标注 |
+| 市场分析 | `tam-sam-som-calculator` | TAM/SAM/SOM 市场规模测算，假设与口径显式化 |
+| 竞品分析 | `competitive-analysis-process` | 竞品分析全流程编排（六步），入口技能 |
+| 竞品分析 | `competitive-research-snapshot` | 逐个竞品快照与对比矩阵（`competitive-analysis-process` 第 2 步转调） |
+| 竞品分析 | `competitive-matrix` | 收益 vs 差异化 2×2 定位矩阵 |
+| 竞品分析 | `battle-card-builder` | 竞品对战卡（`competitive-analysis-process` 第 7 步产出） |
+| 产品开发 | `prd-development` | 结构化 PRD：问题 → 用户 → 方案 → 成功指标 |
+| 项目管理 | `roadmap-planning` | 路线图规划与发布编排 |
+| 项目管理 | `sprint-planning` | 迭代计划：目标、真实产能、风险与依赖 |
+| 卖点提炼 | `positioning-statement` | Geoffrey Moore 式定位陈述（为谁/解决什么/品类/为何不同） |
+| 卖点提炼/介绍 | `message-house` | 价值信息屋：一句屋顶信息 + 三根价值支柱 + 证据 |
+| 卖点提炼/介绍 | `sales-value-narrative` | 销售价值叙事：为何改变/为何现在/为何选我们 + 异议应对 |
+| 产品介绍 | `press-release` | 亚马逊逆向工作法新闻稿：开发前先把产品讲清楚 |
+
+```bash
+npx skills add deanpeters/Product-Manager-Skills --skill market-landscape-scan tam-sam-som-calculator competitive-analysis-process competitive-research-snapshot competitive-matrix battle-card-builder prd-development roadmap-planning sprint-planning positioning-statement message-house sales-value-narrative press-release -p -y --copy
+```
+
+> `competitive-analysis-process` 内部转调 `competitive-research-snapshot`（第 2 步）
+> 和 `battle-card-builder`（第 7 步），已一并安装；其余 Dean 技能均为独立工作流，
+> 自带模板与示例，不依赖外部工具。
+
+### 2. Matt Pocock 产品开发链（3 个，MIT）
+
+来源 [mattpocock/skills](https://github.com/mattpocock/skills)（362,679 ★），
+接续已装的 `grill-with-docs` 形成完整链路：`grill-with-docs → to-spec → to-tickets`。
+
+| 技能 | 用途 |
+| --- | --- |
+| `setup-matt-pocock-skills` | 每个仓库首次使用前跑一次：配置工单系统、标签词表、文档目录（`GLOSSARY.md`/`docs/adr/`） |
+| `to-spec` | 把已讨论的对话合成 spec 并发布到工单系统（不做访谈，只综合） |
+| `to-tickets` | 把 spec 拆成带阻塞关系的工单（tracer-bullet 切片） |
+
+```bash
+npx skills add mattpocock/skills --skill to-spec to-tickets setup-matt-pocock-skills -p -y --copy
+```
+
+### 3. 中文市场研报（2 个，MIT）
+
+来源 [genli-ai/market-research-skills](https://github.com/genli-ai/market-research-skills)
+（73 ★，星数偏低为本组唯一例外理由：内容已逐行审阅、双语、坚持一手来源核查、
+查不到就明说“无法核实”而不编数）。适合中文市场分析与行业研报。
+
+| 技能 | 用途 |
+| --- | --- |
+| `analyst-research` | 端到端研报工作流：轻量决策备忘 / 中量专题简报 / 重量旗舰研报三档，触发时先选档位 |
+| `verifying` | 信息核查：用一手权威来源核对数字、引用与说法，冲突时并列呈现 |
+
+```bash
+npx skills add genli-ai/market-research-skills --skill analyst-research verifying -p -y --copy
+```
+
+### 4. 宠物猫狗营养（1 个，MIT）
+
+来源 [jeffreytse/grimoire-core](https://github.com/jeffreytse/grimoire-core)（11 ★；
+该方向无高星现成技能，故以“人工通读全文 + 权威来源”为准入：技能注明依据
+AAFCO Official Publication 2024、WSAVA 全球营养指南、NRC《犬猫营养需求》，
+且明确写了不适用边界——疾病治疗营养须转兽医、不可替代体检）。
+
+| 技能 | 用途 |
+| --- | --- |
+| `design-pet-nutrition-plan` | 猫狗喂养计划：按生命阶段选粮、核对 AAFCO 充足性声明、热量计算（RER 公式）、分餐与零食预算、7–10 天换粮过渡、按体况评分月度复评 |
+
+```bash
+npx skills add jeffreytse/grimoire-core@design-pet-nutrition-plan -p -y --copy
+```
+
+### 宠物/人食品行业工艺设备：未找到可信现成技能（附候选说明）
+
+把 GitHub 上“pet food manufacturing / HACCP / feed mill / 食品工艺”等方向
+扫了一遍：可信来源里没有“食品（宠物粮）工艺与设备选型”类技能。两个最接近的
+候选已实测/审阅，均未装入本仓库：
+
+- [yinliang420/food-flow-cad](https://github.com/yinliang420/food-flow-cad)：
+  真技能，内容是“食品工厂卫生分区 + 物料/人员/废弃物动线规划 + 出 DWG/A1 PDF”
+  （偏厂房布局与动线，不是设备选型与工艺参数）。0 ★、无许可证文件、
+  运行需 Python（ezdxf/PyMuPDF/Pillow）读图部分还需 .NET 10 SDK，
+  且会在本机下载并编译 ACadSharp。如需使用，请 clone 其仓库后把
+  `skills/food-flow-cad/` 目录放进你本机 Agent 的 skills 目录（本仓库不收录无许可证代码）。
+- [fmodecn/fmode-product-lab](https://github.com/fmodecn/fmode-product-lab)：
+  健康快消/食品新品研发全案生成 CLI（VOC/KANO/价格带/五视图，`npx fmode-product-lab` 可跑）。
+  本机实测能生成 HTML 方案，但其中的市场规模、增长率、份额等数字为模板硬编码、
+  无来源标注——可当概念草图工具，不可直接用于产品决策，故未装其技能。
+
+后续若有自有的设备清单、工艺路线、行业规范等资料，可以在此基础上定制一个
+仓内专属的“食品工艺设备”技能（建议入口：先 `/grill-with-docs` 把工艺边界和
+术语问清并落盘，再写成 `SKILL.md`）。
+
+### 已评估但未安装的其他候选
+
+- [amplitude/builder-skills](https://github.com/amplitude/builder-skills)（170 ★，Amplitude 官方）：
+  `market-research-digest`、`competitor-monitoring` 等依赖 Google Drive / Granola /
+  Chrome MCP 专有工作流，无许可证文件，通用性不如上面四组，故未装。
+- 专用竞品分析小仓库（如 LunaGeller/competitor-analysis-skill 等，≤17 ★）：
+  星数与内容完整度均不及 Dean 技能包的竞品组，故未装。
