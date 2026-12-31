@@ -45,3 +45,56 @@ GitHub 上还有一个名字完全同为 `find-skill` 的仓库
 ```bash
 git clone https://github.com/fockus/claude-skill-find-skill.git
 ```
+
+## 已安装技能：grill-me、grill-with-docs、agent-browser
+
+### 来源与安装命令
+
+| 技能 | 来源仓库 | 上游路径 | 说明 |
+| --- | --- | --- | --- |
+| `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills)（362,679 ★，MIT） | `skills/productivity/grill-me/` | 无状态盘问：逐轮提问直到达成共识，不写文件 |
+| `grill-with-docs` | 同上 | `skills/engineering/grill-with-docs/` | 带文档盘问：边问边把术语写入 `GLOSSARY.md`、把关键决策写入 `docs/adr/` |
+| `grilling` | 同上 | `skills/productivity/grilling/` | 依赖：真正的盘问逻辑，`grill-me` / `grill-with-docs` 都转调它 |
+| `domain-modeling` | 同上 | `skills/engineering/domain-modeling/` | 依赖：术语表与 ADR 的写法规范，含 `ADR-FORMAT.md`、`GLOSSARY-FORMAT.md` |
+| `agent-browser` | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)（57,115 ★，Apache-2.0） | `skills/agent-browser/` | 浏览器自动化 CLI 的配套技能存根 |
+
+安装位置与 `find-skills` 相同：`.agents/skills/<name>/` 为通用目录，并为 Claude Code
+在 `.claude/skills/<name>/` 放了一份副本；版本与哈希锁定在 `skills-lock.json`。
+
+```bash
+# mattpocock 的 grill 系列（4 个，含 2 个必要依赖）
+npx skills add mattpocock/skills --skill grill-me grill-with-docs grilling domain-modeling -p -y --copy
+
+# Vercel 的 agent-browser 技能
+npx skills add vercel-labs/agent-browser@agent-browser -p -y --copy
+```
+
+> 为什么多装了 `grilling` 和 `domain-modeling`：`grill-me/SKILL.md` 只有一句
+> “Call the Skill tool with grilling”，`grill-with-docs` 则要先后调用 `grilling` 与
+> `domain-modeling`。只装入口技能会导致盘问没有逻辑支撑（问法散乱、术语/ADR 不落盘）。
+
+### 怎么用
+
+- `/grill-me`：手动触发（`disable-model-invocation: true`，Agent 不会自己启动）。
+  适合不在具体仓库里、只想把计划/设计想清楚时使用。
+- `/grill-with-docs`：手动触发。适合在仓库里做改动前使用，过程中会按需创建
+  `GLOSSARY.md` 和 `docs/adr/NNNN-*.md`。选哪个的经验法则：没有工作目录用 `grill-me`，
+  在仓库里且一次会话能定下来的改动用 `grill-with-docs`。
+- `agent-browser`：说“打开某网站 / 填表单 / 点按钮 / 截图 / 测试这个网页”等
+  浏览器操作类需求时触发。它本体只是存根，运行时会执行
+  `agent-browser skills get core` 拉取与当前 CLI 版本匹配的完整指南（另有
+  `electron`、`dogfood`、`slack` 等专项指南可按需加载）。
+
+### agent-browser CLI 本体
+
+技能文件进仓库不等于 CLI 进仓库，CLI 是机器级工具，首次使用前需自行安装：
+
+```bash
+npm install -g agent-browser   # 或 npm i -g agent-browser
+agent-browser install          # 下载 Chrome for Testing（首次）
+agent-browser skills list      # 查看可用专项技能
+```
+
+本仓库环境已验证：CLI `agent-browser 0.45.1` 可安装运行、
+`agent-browser skills get core` 正常输出；但沙箱网络无法下载 Chrome
+（`agent-browser install` 在该环境下失败），在自己电脑上执行上述命令即可。
