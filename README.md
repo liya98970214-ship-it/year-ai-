@@ -272,6 +272,28 @@ npx skills add tvhahn/matplotlib-skill@matplotlib -p -y --copy
 （7297 ★，PolyForm Noncommercial 许可）只输出交互 HTML，嵌不进 Markdown 报告与 Google 文档，未安装，
 如需交互式网页图可另行安装。
 
+## 已安装技能：表格数据、PPT、VoC 与价格监测（5 个，本仓库共 34 个）
+
+2026-12-31 按「先定需求 → 调研候选 → 确认后安装」流程补齐 G1–G4 缺口
+（调研与取舍见 [reports/skills-candidates-2026-12-31.md](reports/skills-candidates-2026-12-31.md)）：
+
+| 技能 | 来源 | 干什么 | 注意事项 |
+| --- | --- | --- | --- |
+| `xlsx` | [anthropics/skills](https://github.com/anthropics/skills)（官方，213,888 ★，Apache-2.0） | 表格创建/编辑/分析：公式驱动建模（禁硬编码结果）、假设须标来源、强制重算校验、清洗杂乱表格（G1） | 需 openpyxl/pandas/markitdown（pip 可装）；公式重算校验 `recalc.py` 需本机 LibreOffice |
+| `pptx` | [anthropics/skills](https://github.com/anthropics/skills)（官方，Apache-2.0） | PPT 创建/编辑/校验：pptxgenjs 建 deck、解包改 XML 编辑、自带 schema 校验脚本（G2） | 新建 deck 需 Node（pptxgenjs）；输出标准 .pptx，可进 Google Slides 继续编辑 |
+| `voice-of-customer-miner` | [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills)（CC BY-NC-SA 4.0） | 挖公开评论/论坛里的未满足需求、竞品弱点与切换触发，输出「主题-证据-原声」喂对战卡（G3） | 无特殊依赖；公开声音偏极端，结论是待验证假设须标推断 |
+| `pricing-packaging-tracker` | 同上 | 竞品价格/包装结构化记录并按月/季 diff，支撑对战卡盯防指标（G4） | 无特殊依赖 |
+| `finance-metrics-quickref` | 同上 | 财务指标公式速查（以 SaaS 口径为主，迁移消费品需改口径）（G4） | 仅作公式参考册；单位经济模型本身用 `xlsx` 按需定制 |
+
+```bash
+npx skills add anthropics/skills --skill xlsx pptx -p -y --copy
+npx skills add deanpeters/Product-Manager-Skills --skill voice-of-customer-miner pricing-packaging-tracker finance-metrics-quickref -p -y --copy
+```
+
+烟测（2026-12-31 沙箱）：`xlsx` 生成单罐模型公式表（价格/成本/毛利，公式回读一致）；
+`pptx` 用 pptxgenjs 生成含图表页的 3 页 deck 并验包通过。被否候选
+（GRID-is 无许可、金融建模类 0 ★ 无许可/投行口径、`finance-based-pricing-advisor` SaaS 口径过重）理由见调研报告。
+
 ## 文档中文显示约定
 
 本仓库生成的文档统一中文显示，方便查找：正文中文 + 标题下加中文标题行，

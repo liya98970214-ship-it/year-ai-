@@ -72,6 +72,14 @@
       "source": "smithjoshua/claude-code-cowork-skills-file-organizer",
       "sourceType": "github"
     },
+    "finance-metrics-quickref": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "cf1d57ead069afe8a7055a1dd81f8440ca3eabe7599b9106c2810e121c7c4b21",
+      "installMode": "copy",
+      "skillPath": "skills/finance-metrics-quickref/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
       "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
@@ -152,6 +160,14 @@
       "source": "deanpeters/Product-Manager-Skills",
       "sourceType": "github"
     },
+    "pptx": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "e3c37c284de3a271a7e135d0cea5ead7cfaf002b83719d72e958963ccc5dd52f",
+      "installMode": "copy",
+      "skillPath": "skills/pptx/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
     "prd-development": {
       "commit": "222e27f4101d38146583874a92720593679dd809",
       "computedHash": "a2a24a5d2bf0e7466cda26ca13347d9088f20ebffdcc1d87ff6ca5952b7fd400",
@@ -165,6 +181,14 @@
       "computedHash": "f8502068741f4343b3b3a448598bc56a512eaf5088579ab8113b897cd2e21035",
       "installMode": "copy",
       "skillPath": "skills/press-release/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "pricing-packaging-tracker": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "7e5f82a86d5f6ac93cc9f0dee631acab7a5a8899bab587b359aa6d6685c151fb",
+      "installMode": "copy",
+      "skillPath": "skills/pricing-packaging-tracker/SKILL.md",
       "source": "deanpeters/Product-Manager-Skills",
       "sourceType": "github"
     },
@@ -230,6 +254,22 @@
       "installMode": "copy",
       "skillPath": "skills/verifying/SKILL.md",
       "source": "genli-ai/market-research-skills",
+      "sourceType": "github"
+    },
+    "voice-of-customer-miner": {
+      "commit": "222e27f4101d38146583874a92720593679dd809",
+      "computedHash": "18e42e69982835817aeb750e4847e30d4d79fd0ec1ea06d04d5e32a0f14ba8b8",
+      "installMode": "copy",
+      "skillPath": "skills/voice-of-customer-miner/SKILL.md",
+      "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "xlsx": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "5100b54957a73ce2cb55933b224a483793f5f71555a181f287f43f94a9c1e149",
+      "installMode": "copy",
+      "skillPath": "skills/xlsx/SKILL.md",
+      "source": "anthropics/skills",
       "sourceType": "github"
     }
   },
