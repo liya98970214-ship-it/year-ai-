@@ -209,3 +209,14 @@ npx skills add jeffreytse/grimoire-core@design-pet-nutrition-plan -p -y --copy
   Chrome MCP 专有工作流，无许可证文件，通用性不如上面四组，故未装。
 - 专用竞品分析小仓库（如 LunaGeller/competitor-analysis-skill 等，≤17 ★）：
   星数与内容完整度均不及 Dean 技能包的竞品组，故未装。
+
+## 分析报告：幼猫主食罐市场与竞品分析（2026-12-31）
+
+用本仓库的 `market-landscape-scan`、`tam-sam-som-calculator`、
+`competitive-analysis-process`/`competitive-research-snapshot`/`battle-card-builder`
+技能完成的实战分析，位于 `reports/kitten-main-food-cans/`：
+
+- `01-market-landscape-scan.md`：市场全景（细分、玩家地图、空白与死区）
+- `02-tam-sam-som.md`：规模测算（工作假设：幼猫主食罐 SAM 约 8 亿元，区间 3–16 亿元）
+- `03-competitive-snapshot.md`：皇家/麦富迪/冠能三家快照与对比矩阵
+- `04-battle-cards-and-moves.md`：对战卡、感知地图与三条定位路线（推荐"分周龄离乳过渡罐"）
