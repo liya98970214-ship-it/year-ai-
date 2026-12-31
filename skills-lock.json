@@ -64,6 +64,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "file-organizer": {
+      "commit": "045588860a2a10d3e2f7651e0250a7485d0933f6",
+      "computedHash": "66c893ce09a9609deaf2196361242ae7aca35c72b8315746d454cafddef3b618",
+      "installMode": "copy",
+      "skillPath": "claude-code-skill/SKILL.md",
+      "source": "smithjoshua/claude-code-cowork-skills-file-organizer",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
       "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
@@ -96,6 +104,14 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "local-vault": {
+      "commit": "8aae5e4936688559ac88bfd9406b7d3f952c6d70",
+      "computedHash": "27590758f493627774093093fe77e55a16a911d7f94979277a57f54f3b1bf721",
+      "installMode": "copy",
+      "skillPath": "skills/local-vault/SKILL.md",
+      "source": "genli-ai/market-research-skills",
+      "sourceType": "github"
+    },
     "market-landscape-scan": {
       "commit": "222e27f4101d38146583874a92720593679dd809",
       "computedHash": "3ea82e3f808351d80df05c70c6e70906a34b0b2d360e90b9c934c5e390799889",
@@ -110,6 +126,14 @@
       "installMode": "copy",
       "skillPath": "skills/message-house/SKILL.md",
       "source": "deanpeters/Product-Manager-Skills",
+      "sourceType": "github"
+    },
+    "pickupskill": {
+      "commit": "3fbfcd34b0b80e3d2dcbb277cf37be0e074b1bd2",
+      "computedHash": "3b959055a24cba9903f0ec9faf6fcbe48c7ccd5757368847662fe5f880922713",
+      "installMode": "copy",
+      "skillPath": "skill/SKILL.md",
+      "source": "julilaoshi/pickupskill",
       "sourceType": "github"
     },
     "positioning-statement": {

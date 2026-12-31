@@ -220,3 +220,30 @@ npx skills add jeffreytse/grimoire-core@design-pet-nutrition-plan -p -y --copy
 - `02-tam-sam-som.md`：规模测算（工作假设：幼猫主食罐 SAM 约 8 亿元，区间 3–16 亿元）
 - `03-competitive-snapshot.md`：皇家/麦富迪/冠能三家快照与对比矩阵
 - `04-battle-cards-and-moves.md`：对战卡、感知地图与三条定位路线（推荐"分周龄离乳过渡罐"）
+
+## 已安装技能：文件管理整理（3 个）
+
+在 GitHub 上按「整理文件 / organize files / 知识库」检索并逐个审阅后安装：
+
+| 技能 | 来源 | 干什么 | 注意事项 |
+| --- | --- | --- | --- |
+| `file-organizer` | [smithjoshua/claude-code-cowork-skills-file-organizer](https://github.com/smithjoshua/claude-code-cowork-skills-file-organizer)（62 ★，MIT） | PARA 法建第二大脑：0-Inbox → 1-Projects / 2-Areas / 3-Resources / 4-Archive，智能归类、建议改名、重复文件处理，全程留痕可回滚 | 含少量针对垃圾文件（`.DS_Store`、`~$*`、空文件）的删除命令，执行删除类操作前请先人工确认范围；用户文件只移动不删除 |
+| `pickupskill` | [julilaoshi/pickupskill](https://github.com/julilaoshi/pickupskill)（8 ★，MIT） | 谨慎原地整理：只碰你指定的文件夹，保留项目包与依赖不动，零散文件收进浅层分组，不套模板、不删不盖，过程记在目标文件夹的 `.pickupskill/` 本地日志（不上传） | 星数低，但技能自带验证工作流、安全规则最严（保护含 `AI不要移动` 的文件夹、不跟随符号链接）；适合先拿杂乱下载夹试水 |
+| `local-vault` | [genli-ai/market-research-skills](https://github.com/genli-ai/market-research-skills)（73 ★，MIT） | 知识库整理：把 PDF/Word/PPT/Excel/图片/网页等原始文件转成带检索元数据的 Markdown 库（本地优先），再基于库回答问题并标注缺失/有损处 | 需本机依赖（pandoc、python-pptx、openpyxl、pymupdf4llm 等，见技能内说明）；MinerU 云 OCR 为可选兜底，需自备 token，不填则跳过对应文件并提示 |
+
+```bash
+npx skills add smithjoshua/claude-code-cowork-skills-file-organizer@file-organizer -p -y --copy
+npx skills add julilaoshi/pickupskill@pickupskill -p -y --copy
+npx skills add genli-ai/market-research-skills@local-vault -p -y --copy
+```
+
+未安装的候选（已评估）：[claude-office-skills/skills](https://github.com/claude-office-skills/skills)
+的 `file-organizer`（636 ★）frontmatter 非标准（名称带空格大写）且声称依赖 office-mcp，
+与已装的 PARA 版同名冲突；[wudengmao-spec/file-organizer](https://github.com/wudengmao-spec/file-organizer)
+（0 ★）是中文触发、用脚本强制层级/禁删/回滚的实现，思路很好，但与已装技能同名，
+如需中文脚本版可替换安装。
+
+## 文档中文显示约定
+
+本仓库生成的文档统一中文显示，方便查找：正文中文 + 标题下加中文标题行，
+并登记到 [reports/中文文档索引.md](reports/中文文档索引.md)（按中文标题/关键词检索）。规则见索引文件末尾。
