@@ -243,6 +243,24 @@ npx skills add genli-ai/market-research-skills@local-vault -p -y --copy
 （0 ★）是中文触发、用脚本强制层级/禁删/回滚的实现，思路很好，但与已装技能同名，
 如需中文脚本版可替换安装。
 
+## 已安装技能：图表展示（1 个，本仓库共 29 个）
+
+| 技能 | 来源 | 干什么 |
+| --- | --- | --- |
+| `matplotlib` | [tvhahn/matplotlib-skill](https://github.com/tvhahn/matplotlib-skill)（41 ★，MIT） | 静态图表制作：先从数据里找「主张」→选图型（条形/趋势/堆叠/热力/散点/斜率哑铃等，含 `patterns/` 模板）→排版（主张式标题、数据直接标注、来源脚注）→ `scripts/proof.py` 校对数字与碰撞→输出 PNG/PDF（另有 `atlas/` 范例图库与 `style-reference.md` 风格规范）。报告核心数据自动用它配图：对比用条形/区间图、趋势用折线/柱状、竞品多维比较用雷达图、定位关系用散点感知图 |
+
+```bash
+npx skills add tvhahn/matplotlib-skill@matplotlib -p -y --copy
+# 运行依赖：Python + matplotlib（pip install matplotlib）；中文标签需本机 CJK 字体
+#（Windows 微软雅黑 / macOS 苹方 / Linux Noto Sans CJK 或思源黑体），图表脚本会自动注册，缺失时告警
+```
+
+未安装的候选（已评估）：[holtzy/dataviz-skills](https://github.com/holtzy/dataviz-skills)
+的 `matplotlib`（298 ★，MIT，含 D3/ggplot2 等多技能）与已装技能同名冲突，二选一保留本技能；
+[larashero3-dotcom/lieflat-charts](https://github.com/larashero3-dotcom/lieflat-charts)
+（7297 ★，PolyForm Noncommercial 许可）只输出交互 HTML，嵌不进 Markdown 报告与 Google 文档，未安装，
+如需交互式网页图可另行安装。
+
 ## 文档中文显示约定
 
 本仓库生成的文档统一中文显示，方便查找：正文中文 + 标题下加中文标题行，
@@ -252,3 +270,8 @@ npx skills add genli-ai/market-research-skills@local-vault -p -y --copy
 [year-ai 报告](https://drive.google.com/drive/folders/12tigEHdylFoJywAisz5jzUJl0NXJ1GIa)，
 每份报告一篇同名 Google 文档，链接回填到中文索引的「Google 文档」列；
 仓库 Markdown 为定稿源，Google 文档为阅读副本，报告修改后重新上传更新。
+
+报告自动配图：定稿报告的核心数据自动用 `matplotlib` 技能配图（对比→条形/区间图，
+趋势→折线/柱状图，竞品多维→雷达图，定位→散点图），图片存报告 `assets/`、
+脚本存 `assets/scripts/`，图注标口径与事实/推断/假设；图片随报告同步到
+Drive「year-ai 报告」文件夹。规则见索引文件末尾第 6 条。

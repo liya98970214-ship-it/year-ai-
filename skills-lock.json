@@ -120,6 +120,14 @@
       "source": "deanpeters/Product-Manager-Skills",
       "sourceType": "github"
     },
+    "matplotlib": {
+      "commit": "5ac8032ee55c028ab2a5ae420b4ac594d1354781",
+      "computedHash": "d447455a3ab33ffd8494c2858788b8040ebfc25eb450a4af818318218b4d981f",
+      "installMode": "copy",
+      "skillPath": "skills/matplotlib/SKILL.md",
+      "source": "tvhahn/matplotlib-skill",
+      "sourceType": "github"
+    },
     "message-house": {
       "commit": "222e27f4101d38146583874a92720593679dd809",
       "computedHash": "f292746f328dfe2566355581496cb72a99c6b6d72349d31be9338a856e0a4732",
