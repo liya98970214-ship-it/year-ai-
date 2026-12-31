@@ -247,3 +247,8 @@ npx skills add genli-ai/market-research-skills@local-vault -p -y --copy
 
 本仓库生成的文档统一中文显示，方便查找：正文中文 + 标题下加中文标题行，
 并登记到 [reports/中文文档索引.md](reports/中文文档索引.md)（按中文标题/关键词检索）。规则见索引文件末尾。
+
+后续所有整理定稿的报告同步整理到 Google 文档：Drive 文件夹
+[year-ai 报告](https://drive.google.com/drive/folders/12tigEHdylFoJywAisz5jzUJl0NXJ1GIa)，
+每份报告一篇同名 Google 文档，链接回填到中文索引的「Google 文档」列；
+仓库 Markdown 为定稿源，Google 文档为阅读副本，报告修改后重新上传更新。
